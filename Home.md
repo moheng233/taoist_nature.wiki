@@ -1,1 +1,6 @@
-Welcome to the taoist_nature wiki!
+# 道法自然
+一个专精于【文字编程】自动化的MCmod
+嘛，目前只做fabric 1.15.2版本
+
+## 文字编程
+
